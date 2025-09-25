@@ -20,7 +20,7 @@ function Counter(){
     //     setc(0);
     setc((currentval)=>{
         return 0;
-    })
+    });
      }
 
     //ui
