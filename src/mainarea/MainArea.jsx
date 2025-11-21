@@ -25,11 +25,11 @@ function Counter(){
 
     //ui
     return(
-        <div className="border -1 m-2 p-2 border-secondary">
-            <h3>Counter:{c}</h3>
-            <button onClick={()=>{inc()}}>Increment</button>
-            <button onClick={()=>{dec()}} style={{marginLeft:"7px"}}>Decrement</button>
-            <button onClick={()=>{res()}} style={{marginLeft:"7px"}}>Reset</button>
+        <div className="border -1 m-4 p-5 border-secondary">
+            <h3>Count:{c}</h3>
+            <button className="btn btn-success bg-success-subtle text-dark" onClick={()=>{inc()}}>Increment</button>
+            <button className="btn btn-danger bg-danger-subtle text-dark" onClick={()=>{dec()}} style={{marginLeft:"7px"}}>Decrement</button>
+            <button className="btn btn-warning bg-warning-subtle"  onClick={()=>{res()}} style={{marginLeft:"7px"}}>Reset</button>
         </div>
     )
 }
